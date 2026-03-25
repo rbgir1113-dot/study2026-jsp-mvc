@@ -28,4 +28,14 @@ public class ProductDAO {
 		return Optional.ofNullable(sqlSession.selectOne("product.select", id));
 	}
 	
+	
+	public void update(ProductVO productVO) {
+		sqlSession.update("product.update", productVO);
+	}
+
+	public void delete(Long id) {
+		sqlSession.delete("product.delete", id);
+	}
+	
+	
 }

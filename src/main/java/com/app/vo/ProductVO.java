@@ -3,10 +3,10 @@ package com.app.vo;
 import java.util.Objects;
 
 public class ProductVO {
-	Long id;
-	String productName;
-	int productPrice;
-	int productStock;
+	private Long id;
+	private String productName;
+	private int productPrice;
+	private int productStock;
 	
 	public ProductVO() {;}
 

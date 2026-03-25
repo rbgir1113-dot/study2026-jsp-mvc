@@ -29,7 +29,7 @@
 		</tr>	
 		</table>
 		<a href="/mvc/update.product?id=<%=product.getId() %>">수정하기</a>
-   		<a href="/mvc/delete.product?id=<%=product.getId() %>">삭제하기</a>
+   		<a href="/mvc/delete-ok.product?id=<%=product.getId() %>">삭제하기</a>
 	
 </body>
 </html>
