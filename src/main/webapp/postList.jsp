@@ -16,7 +16,7 @@
 	%>
 		<table border="1">
 			<tr>
-				<th>글 번호</th>
+				<th>게시글 번호</th>
 				<th>게시글 제목</th>
 				<th>게시글 내용</th>
 				<th>작성 날짜</th>

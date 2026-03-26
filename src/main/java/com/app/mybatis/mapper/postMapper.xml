@@ -3,8 +3,13 @@
 
 <mapper namespace = "post">
 	<insert id="insert" parameterType="PostVO">
+	
+		<selectKey keyProperty = "id" resultType="Long" order="BEFORE">
+			SELECT SEQ_POST.NEXTVAL FROM DUAL
+		</selectKey>
+	
 		INSERT INTO TBL_POST (ID, POST_TITLE,POST_CONTENT)
-		VALUES (SEQ_POST.NEXTVAL, #{postTitle}, #{postContent})
+		VALUES (#{id}, #{postTitle}, #{postContent})
 	</insert>
 
 	<select id="selectAll" resultType="PostVO">
